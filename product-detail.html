@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Detail - ShopZone</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">ShopZone</a>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+                <a href="wishlist.html">Wishlist (<span id="wishlist-count">0</span>)</a>
+            </div>
+            <div class="nav-actions">
+                <button id="theme-toggle" class="theme-btn">🌙</button>
+                <div id="auth-section"></div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div id="product-detail"></div>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

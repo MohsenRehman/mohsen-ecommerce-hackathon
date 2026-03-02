@@ -1,0 +1,70 @@
+# ShopZone E-Commerce Website
+
+A fully responsive e-commerce web application built with vanilla HTML, CSS, and JavaScript.
+
+## Features
+
+### User Authentication
+
+- User registration with name, email, and password
+- Login with email and password validation
+- Logout functionality
+- Protected routes (Cart, Wishlist require login)
+
+### Product Management
+
+- Dynamic product listing
+- Product detail page with URL parameters
+- Product cards with image, name, price, rating
+- Add to cart and wishlist buttons
+
+### Search & Filter
+
+- Live search by product name
+- Filter by category (Electronics, Shoes, Clothing, Accessories)
+- Sort by price (Low to High, High to Low)
+
+### Pagination
+
+- 6 products per page
+- Page numbers with active state
+- Previous/Next buttons
+- Dynamic updates without page reload
+
+### Cart System
+
+- Add products to cart
+- Increase/decrease quantity
+- Remove items from cart
+- Total price calculation
+- Cart badge count
+- Stock limit validation
+- Persistent storage with localStorage
+
+### Wishlist
+
+- Add/remove products from wishlist
+- Wishlist badge count
+- Separate wishlist page
+- Move to cart functionality
+- Persistent storage with localStorage
+
+### Theme
+
+- Light/Dark mode toggle
+- Theme preference saved in localStorage
+- Smooth transitions between themes
+
+### Responsive Design
+
+- Desktop, tablet, and mobile friendly
+- Mobile navigation menu
+- Flexible grid layouts
+
+## How to Run
+
+1. Download or clone the repository
+2. Open `index.html` in your web browser
+3. No server or build process required
+
+## File Structure
